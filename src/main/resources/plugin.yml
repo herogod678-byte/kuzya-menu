@@ -1,0 +1,14 @@
+name: KuzyaMenu
+version: 1.0.0
+main: ru.kuzya.menu.KuzyaMenu
+api-version: '1.21'
+description: Главное меню, донат-меню и справка
+softdepend: [KuzyaShop, KuzyaRegions, KuzyaAuction, KuzyaSpawn, KuzyaDuel, KuzyaCore, KuzyaRewards, KuzyaBoard]
+commands:
+  menu:
+    description: "Главное меню сервера"
+    aliases: [меню, помощь]
+    usage: "/menu"
+permissions:
+  menu.admin:
+    default: op
